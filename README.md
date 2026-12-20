@@ -3,7 +3,7 @@
 Reverse Engineering des **BMPS** (Battery Management Power System) der PocketQube-Plattform **QUBIK** von der Libre Space Foundation.
 
 - Originalprojekt: [librespacefoundation/qubik/qubik-bmps][repo], Lizenz [CERN OHL v1.2][license]
-- Untersuchter Stand: `master`, Commit [`26dc7958`][c-26dc]
+- Untersuchter Stand: `master`, Commit [`3bcf2fef`][c-head] vom 10.06.2026
 - Werkzeug: KiCad 10
 
 > **So sind die Aussagen belegt**
@@ -334,7 +334,7 @@ Diese Punkte stehen in keiner gefundenen Quelle:
 
 **Projekt**
 
-- [Repo][repo], Commit [`26dc7958`][c-26dc]: [Schaltplan][sch], [Platine][pcb]
+- [Repo][repo], Commit [`3bcf2fef`][c-head]: [Schaltplan][sch], [Platine][pcb]
 - [Issue #11][i11] · [Issue #30][i30]
 - Commits [4afbe20f][c-4afb] · [cdf8217b][c-cdf8] · [1c4902a6][c-1c49] · [ad262c12][c-ad26]
 - [Tags][tags]
@@ -349,20 +349,20 @@ Diese Punkte stehen in keiner gefundenen Quelle:
 - max17261-tester: [main.c Z. 118][tester118]
 
 [repo]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps
-[license]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/LICENSE
-[c-26dc]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/commit/26dc795834a7ee1b108884aff8117713c273c7d7
-[sch]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_sch
-[pcb]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_pcb
-[s1794]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_sch#L1794
-[s1812]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_sch#L1812
-[s1867]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_sch#L1867
-[s2486]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_sch#L2486
-[s2497]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_sch#L2497
-[s2507]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_sch#L2507
-[s2518]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_sch#L2518
-[s2529]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_sch#L2529
-[s2540]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_sch#L2540
-[s5088]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/26dc795834a7ee1b108884aff8117713c273c7d7/bmps.kicad_sch#L5088
+[license]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/LICENSE
+[c-head]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/commit/3bcf2fefdb70433342e38dc75c579986f695b963
+[sch]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_sch
+[pcb]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_pcb
+[s1794]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_sch#L1794
+[s1812]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_sch#L1812
+[s1867]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_sch#L1867
+[s2486]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_sch#L2486
+[s2497]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_sch#L2497
+[s2507]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_sch#L2507
+[s2518]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_sch#L2518
+[s2529]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_sch#L2529
+[s2540]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_sch#L2540
+[s5088]: https://gitlab.com/librespacefoundation/qubik/qubik-bmps/-/blob/3bcf2fefdb70433342e38dc75c579986f695b963/bmps.kicad_sch#L5088
 [ti]: https://www.ti.com/lit/ds/symlink/tps62136.pdf
 [t1]: https://www.ti.com/lit/ds/symlink/tps62136.pdf#page=1
 [t3]: https://www.ti.com/lit/ds/symlink/tps62136.pdf#page=3
