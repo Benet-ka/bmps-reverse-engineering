@@ -32,22 +32,25 @@ flowchart LR
     K1["Kill-Switch 1<br/>J1 Pin 3 und 4"]
     REG["Regler U1<br/>TPS621361"]
     BUS["PQ9-Bus<br/>V1 = 3,3 V"]
-    K2["Kill-Switch 2<br/>J1 Pin 2 und 1"]
     RS["Rs1 und Rs2<br/>je 20 mΩ, parallel"]
-    PV["Solarpanels<br/>PG1 bis PG4, J1 Pin 5 und 6"]
+    K2["Kill-Switch 2<br/>J1 Pin 1 und 2"]
     FG["Fuel Gauge U2<br/>MAX17261"]
 
     BAT -->|"Vbat+"| K1
     K1 -->|"EPS-PWR"| REG
     REG -->|"3v3"| BUS
-    BUS -->|"GND"| K2
-    K2 -->|"KILL-GND"| RS
-    RS -->|"Vbat-"| BAT
-    PV ---|"Plus an Vbat+"| BAT
-    PV ---|"Minus an GND"| K2
-    FG -.->|"misst Strom"| RS
-    FG -.->|"misst Spannung und Temperatur"| BAT
+    BAT ---|"Vbat-"| RS
+    RS ---|"KILL-GND"| K2
+    K2 ---|"GND"| BUS
+    RS -.->|"Strom"| FG
+    BAT -.->|"Spannung und Temperatur"| FG
 ```
+
+So liest man das Bild:
+
+- Oben läuft der Plus-Weg zum Bus, unten der Minus-Weg zurück.
+- Gestrichelt ist, was der Fuel Gauge misst.
+- Die Solarpanels fehlen im Bild. Sie hängen an `Vbat+` und `GND`, siehe [Warum der Aufbau so ist](#warum-der-aufbau-so-ist).
 
 **Strompfad** **[Datei]**:
 
